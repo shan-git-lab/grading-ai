@@ -1,0 +1,15 @@
+{
+  "_help": "Ground-truth reference comics shown to the model as few-shot examples when analysing a photo. Add one object to 'examples' per comic: 'image' is a path inside reference/ (jpg/png/webp only, ~800px wide), 'verified' holds the CORRECT answer using the same field names as ComicAppraisalSchema (src/lib/schema.ts), 'notes' explains what the model tends to get wrong. Keep to 5-10 entries; at most 5 are sent per request. See _template.",
+  "_template": {
+    "image": "covers/raj-nagraj-001.jpg",
+    "verified": {
+      "title_english": "Nagraj",
+      "publisher": "Raj Comics",
+      "issue_number": "1",
+      "edition_type": "Original Print",
+      "estimated_grade": "6.0"
+    },
+    "notes": "Hindi cover; the Rs 5 cover price is the original, not a reprint."
+  },
+  "examples": []
+}

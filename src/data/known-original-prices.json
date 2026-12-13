@@ -1,0 +1,10 @@
+{
+  "_help": "Original cover prices (in rupees) for specific titles. A copy printed at a HIGHER price is treated as a later reprint. Add one object per title: 'title' is the display name, 'aliases' are other spellings (English or Devanagari) that should match, 'original_price_rs' is the original cover price. Matching ignores case and punctuation.",
+  "titles": [
+    {
+      "title": "Taj Mahal Ki Chori",
+      "aliases": ["Taj Mahal Ki Chori", "Taj Mahal Ke Chori", "Tajmahal Ki Chori", "ताज महल की चोरी", "ताजमहल की चोरी"],
+      "original_price_rs": 6
+    }
+  ]
+}
