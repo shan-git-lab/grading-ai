@@ -39,11 +39,3 @@ Optional: copy `.env.example` to `.env.local` for future-week keys. `/api/analyz
 | `src/components/` | `CatalogTab`, `GraderTab`, shared UI |
 | `src/app/api/analyze-comic/` | Automation stub for Weeks 3–4 |
 
-## 6-week agentic roadmap
-
-1. **Week 1 — Manual workflow MVP:** photo upload + paste-chat-JSON, catalog, grader, offer slips (this repo).
-2. **Week 2 — Persistence:** database (`DATABASE_URL`), accounts, and syncing the catalog beyond one browser.
-3. **Week 3 — Vision automation:** `/api/analyze-comic` calls a vision model via OpenRouter; no more copy/paste.
-4. **Week 4 — Metadata enrichment:** Metron lookups to verify issues, UPCs and key-issue data.
-5. **Week 5 — Pricing agent:** sales comps and market data feeding FMV, with human-in-the-loop review.
-6. **Week 6 — Polish & launch:** batch intake, shop/B2B workflows, exports, and deployment.
