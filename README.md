@@ -2,7 +2,6 @@
 
 A dual-purpose **comic book Cataloguer and Grader / Buy-Offer desk** for **Indian and International** comics, in **English and Hindi (Devanagari)**. Built with Next.js (App Router), TypeScript, Tailwind CSS and Zod.
 
-> Week 1 runs with **zero API cost**: no LLM key is needed. Everything is stored in your browser's `localStorage`.
 
 ## Workflow
 
